@@ -1,0 +1,28 @@
+# Prefer Python 3.13 for this pinned baseline.
+
+# Notebook authoring and execution
+ipykernel==6.29.5
+ipywidgets==8.1.5
+jupyterlab==4.3.5
+nbconvert==7.16.6
+nbformat==5.10.4
+
+# Core analytics and visualization
+matplotlib==3.10.0
+networkx==3.4.2
+numpy==2.2.2
+pandas==2.2.3
+pyvis==0.3.2
+scikit-learn==1.6.1
+seaborn==0.13.2
+tqdm==4.67.1
+
+# Knowledge graph tooling
+rdflib==7.1.3
+
+# Test and lint
+pytest==8.3.4
+pytest-cov==6.0.0
+ruff==0.9.6
+
+# Phase 3+ ML packages are intentionally excluded from the base environment.
